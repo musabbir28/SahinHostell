@@ -1,0 +1,434 @@
+
+
+
+
+@media (max-width: 768px) {
+
+
+    nav .container {
+        display: flex !important;
+        flex-direction: row !important; 
+        justify-content: space-between !important; 
+        align-items: center !important;
+        padding: 18px 15px !important; 
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+   
+    nav .container > div:first-child {
+        text-align: left !important;
+    }
+
+    nav .container a.text-2xl {
+        font-size: 26px !important; 
+        font-weight: 800 !important; 
+        letter-spacing: 0.5px !important; 
+    }
+
+   
+    nav .container > div.flex {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        gap: 0 !important;
+    }
+
+   
+    nav .container span.font-semibold {
+        display: inline-block !important;
+        font-size: 14px !important; 
+        font-weight: 600 !important;
+        color: #93c5fd !important; 
+        text-align: right !important;
+        white-space: nowrap !important; 
+    }
+
+    
+    nav .container a[href*="logout"] {
+        display: none !important;
+    }
+    
+   
+    body > .flex {
+        display: block !important;
+    }
+    
+   
+    body > .flex > div.w-64 {
+        width: 100% !important;
+        min-height: auto !important;
+        padding: 25px 20px !important;
+        background-color: #1e3a8a !important; 
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important; 
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+  
+    body > .flex > div.w-64 h2 {
+        display: block !important;
+        font-size: 32px !important; 
+        font-weight: 800 !important;
+        text-align: center !important;
+        margin: 0 auto 5px auto !important;
+        width: 100% !important;
+    }
+
+  
+    body > .flex > div.w-64 h2 span {
+        display: block !important;
+        font-size: 18px !important;
+        font-weight: 500 !important;
+        color: #e2e8f0 !important;
+        text-align: center !important;
+        margin: 8px auto 12px auto !important;
+    }
+ 
+   
+    body > .flex > div.w-64 > a.bg-red-600, 
+    body > .flex > div.w-64 button.bg-red-600,
+    body > .flex > div.w-64 div.bg-red-600 {
+        display: none !important;
+    }
+
+  
+    body > .flex > div.w-64 ul {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 12px !important;
+        margin-top: 15px !important;
+    }
+
+    body > .flex > div.w-64 ul li {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    body > .flex > div.w-64 ul li a {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        padding: 14px 20px !important;
+        font-size: 16px !important;
+        font-weight: 600 !important;
+        border-radius: 12px !important;
+        width: 100% !important;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    }
+
+    body > .flex > div.w-64 ul li a i {
+        font-size: 18px !important;
+        margin-right: 12px !important;
+        width: 24px !important;
+        text-align: center !important;
+    }
+
+    
+    .flex-1 {
+        width: 100% !important;
+    }
+
+    .flex-1 > div.bg-white {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        padding: 20px !important;
+        gap: 15px !important;
+    }
+
+    .flex-1 > div.bg-white > .flex.gap-4 {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+    }
+
+    .flex-1 > div.bg-white > .flex.gap-4 > div {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .p-10 {
+        padding: 15px !important;
+    }
+
+    form button {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    .overflow-hidden {
+        overflow-x: auto !important;
+    }
+    table {
+        min-width: 550px !important;
+    }
+
+  
+    body .min-h-screen > div:first-child,
+    .profile-header-container {
+        display: flex !important;
+        flex-direction: row !important; 
+        align-items: center !important;
+        gap: 15px !important;
+        padding: 15px !important;
+    }
+    
+    body .min-h-screen img,
+    .profile-header-container img {
+        width: 80px !important;  
+        height: 80px !important;
+        border-radius: 50% !important; 
+        object-fit: cover !important;
+        flex-shrink: 0 !important; 
+    }
+
+    
+    body .min-h-screen h2,
+    .profile-header-container h2 {
+        font-size: 24px !important;
+        font-weight: 800 !important;
+        margin: 0 0 4px 0 !important;
+        white-space: nowrap !important; 
+        overflow: visible !important;
+        text-overflow: clip !important; 
+        max-width: none;
+    }
+
+ 
+    body .min-h-screen p.text-xl,
+    .profile-header-container p {
+        font-size: 14px !important; 
+        margin: 0 0 8px 0 !important;
+    }
+
+  
+    body .min-h-screen .mt-5.flex,
+    .profile-header-container .flex.gap-3 {
+        margin-top: 5px !important;
+        display: flex !important;
+        flex-direction: row !important; 
+        flex-wrap: nowrap !important; 
+        gap: 8px !important;
+    }
+
+   
+    body .min-h-screen .mt-5 span,
+    .profile-header-container .flex.gap-3 span {
+        padding: 4px 10px !important; 
+        font-size: 12px !important;
+        white-space: nowrap !important;
+    }
+
+
+   
+    .p-10 {
+        padding: 15px !important;
+    }
+
+    .p-10 form .flex {
+        display: flex !important;
+        flex-direction: column !important; 
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+  
+    .p-10 input[type="file"] {
+        width: 100% !important;
+        display: block !important;
+        padding: 12px !important;
+        box-sizing: border-box !important;
+    }
+
+    .p-10 button[type="submit"] {
+        width: 100% !important;
+        display: block !important;
+        padding: 12px !important;
+        height: auto !important;
+        text-align: center !important;
+    }
+
+
+
+
+
+
+
+
+
+    .flex-1 > div.bg-white {
+        display: flex !important;
+        flex-direction: column !important; 
+        align-items: center !important;   
+        justify-content: center !important;
+        padding: 25px 20px !important;   
+        gap: 8px !important;             
+        width: 100% !important;
+        text-align: center !important;    
+        box-sizing: border-box !important;
+    }
+
+
+    .flex-1 > div.bg-white > div:first-child {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;    
+        width: 100% !important;
+    }
+
+
+    .flex-1 > div.bg-white h1.text-4xl {
+        font-size: 28px !important; 
+        font-weight: 800 !important;
+        text-align: center !important;
+        margin: 0 auto !important;
+        line-height: 1.2 !important;
+    }
+
+
+    .flex-1 > div.bg-white p.text-gray-500 {
+        font-size: 15px !important;
+        text-align: center !important;
+        margin: 0 auto !important;
+    }
+
+
+    .flex-1 > div.bg-white > div.bg-gray-900 {
+        display: none !important; 
+    }
+
+
+
+
+
+
+    
+    .bg-white.shadow.px-10.py-6 {
+        display: flex !important;
+        flex-direction: column !important; 
+        align-items: center !important;    
+        justify-content: center !important;
+        padding: 30px 15px !important;    
+        gap: 20px !important;             
+        width: 100% !important;
+        text-align: center !important;    
+        box-sizing: border-box !important;
+    }
+
+
+    .bg-white.shadow.px-10.py-6 > div:first-child {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;    
+        width: 100% !important;
+        gap: 4px !important;
+    }
+
+
+    .bg-white.shadow.px-10.py-6 h1.text-4xl {
+        font-size: 28px !important; 
+        font-weight: 800 !important;
+        text-align: center !important;
+        margin: 0 auto !important;
+        line-height: 1.2 !important;
+    }
+
+
+    .bg-white.shadow.px-10.py-6 p.text-gray-500 {
+        font-size: 15px !important;
+        text-align: center !important;
+        margin: 0 auto !important;
+    }
+
+    .bg-white.shadow.px-10.py-6 div.flex.gap-4 {
+        display: flex !important;
+        flex-direction: row !important;     
+        flex-wrap: wrap !important;         
+        justify-content: center !important; 
+        align-items: center !important;
+        width: 100% !important;
+        gap: 10px !important;              
+    }
+
+
+    .bg-white.shadow.px-10.py-6 div.flex.gap-4 > div {
+        flex: 1 !important;              
+        min-width: 90px !important;        
+        padding: 10px 8px !important;       
+        border-radius: 14px !important;     
+        text-align: center !important;
+    }
+
+  
+    .bg-white.shadow.px-10.py-6 div.flex.gap-4 > div p {
+        font-size: 12px !important;        
+        margin-bottom: 2px !important;
+    }
+
+   
+    .bg-white.shadow.px-10.py-6 div.flex.gap-4 > div h2.text-2xl {
+        font-size: 18px !important;        
+        font-weight: 700 !important;
+        margin: 0 !important;
+    }
+
+
+
+
+
+   
+    
+    .flex-1 .flex.gap-4.flex-wrap {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important; 
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+    /* ২. প্রতিটি কার্ডের ভেতরের লেআউট ফিক্স */
+    .flex-1 .flex.gap-4.flex-wrap > div {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 14px 12px !important; 
+        box-sizing: border-box !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    /* কার্ডের ভেতরের flex কন্টেইনার */
+    .flex-1 .flex.gap-4.flex-wrap > div .flex.items-center {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    /* আইকন এবং টেক্সট সাইজ মোবাইলের জন্য এডজাস্ট */
+    .flex-1 .flex.gap-4.flex-wrap > div i.text-2xl {
+        font-size: 20px !important;
+    }
+
+    .flex-1 .flex.gap-4.flex-wrap > div p.text-sm {
+        font-size: 12px !important;
+        line-height: 1.2 !important;
+    }
+
+    .flex-1 .flex.gap-4.flex-wrap > div h2.text-2xl {
+        font-size: 18px !important;
+        margin-top: 2px !important;
+    }
+
+    /* ৩. কালো রঙের প্রোফাইল স্টুডেন্ট কার্ডটি সম্পূর্ণ বাদ (হাইড) */
+    .flex-1 .flex.gap-4.flex-wrap > div.bg-gray-900 {
+        display: none !important; 
+    }
+    
+    
+}
+
